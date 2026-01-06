@@ -1,64 +1,62 @@
-<h1 align="center">Hi 👋, I'm Vansh Fermahe</h1>
-<h3 align="center">Full Stack Developer | Java • MERN • Backend Enthusiast</h3>
+<h1 align="center">👋 Hi, I'm Vansh Fermahe</h1>
+<h3 align="center">🚀 Full Stack Developer | Java • MERN • Backend Enthusiast</h3>
 
 <p align="center">
-  🚀 Passionate about building scalable web applications & solving real-world problems  
-  <br/>
-  🎓 Computer Science Student with strong fundamentals and hands-on project experience
+  <img src="https://komarev.com/ghpvc/?username=VanshFermahe&label=Profile%20Views&color=blue&style=flat" />
+</p>
+
+<p align="center">
+  Passionate about building scalable web applications and solving real-world problems<br/>
+  🎓 Computer Science Student with strong CS fundamentals & hands-on project experience
 </p>
 
 ---
 
-## 🧠 About Me
-- 💻 Full Stack Developer with experience in **Java, MERN & Backend Systems**
-- 🔐 Worked with **Authentication (JWT, Google OAuth)** and RESTful APIs
-- 📚 Strong foundation in **DSA, OS, DBMS, CN & IoT**
-- 🌱 Constantly improving problem-solving skills on **LeetCode**
-- 🎯 Career Goal: **Become a skilled Software Engineer**
+## 👨‍💻 About Me
+- 💻 Full Stack Developer experienced in **Java, MERN & backend systems**
+- 🔐 Implemented secure authentication using **JWT & Google OAuth**
+- 📚 Strong fundamentals in **DSA, OS, DBMS, CN & IoT**
+- 🧠 Regular **LeetCode problem solver**
+- 🎯 Goal: **Become a skilled Software Engineer**
 
 ---
 
-## 🛠️ Skills & Tech Stack
+## 🛠️ Tech Stack
 
-### 🚀 Programming Languages
-`C` `C++` `Java` `JavaScript` `Python`
+### 💡 Languages
+<p>
+  <img src="https://skillicons.dev/icons?i=c,cpp,java,js,python" />
+</p>
 
-### 🧩 Computer Science Fundamentals
-`Data Structures & Algorithms`  
-`Operating Systems`  
-`DBMS`  
-`Computer Networks`  
-`IoT`
+### 🎨 Frontend
+<p>
+  <img src="https://skillicons.dev/icons?i=react,html,css,tailwind" />
+</p>
 
-### 🎨 Frontend Development
-`React.js` `React Router` `Tailwind CSS`  
-`HTML5` `CSS3` `Axios`
+### ⚙️ Backend
+<p>
+  <img src="https://skillicons.dev/icons?i=nodejs,express,spring,django" />
+</p>
 
-### ⚙️ Backend Development
-`Java (Spring Boot)`  
-`Node.js` `Express.js`  
-`Django`  
-`RESTful APIs`  
-`JWT Authentication`  
-`Google OAuth`
-
-### 🗄️ Databases & Storage
-`MongoDB` `MySQL` `MS SQL`
+### 🗄️ Databases
+<p>
+  <img src="https://skillicons.dev/icons?i=mongodb,mysql" />
+</p>
 
 ### 🧰 Tools & Platforms
-`Git` `GitHub` `VS Code`  
-`IntelliJ IDEA` `Postman`  
-`Vercel` `Netlify` `Canva`
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,vercel,netlify" />
+</p>
 
 ---
 
-## 📌 Featured Projects
+## 🚀 Featured Projects
 - 🔹 **AI Article Summarizer** – Chrome extension to summarize web content using AI
 - 🔹 **Real-Time Chat Application** – Spring Boot + React + WebSockets
-- 🔹 **Expense Tracker** – Full-stack MERN based finance manager
-- 🔹 **Quiz Application** – Backend-driven quiz & assessment system
+- 🔹 **Expense Tracker** – MERN-based personal finance manager
+- 🔹 **Quiz Application** – Backend-driven assessment platform
 
-👉 Check out my repositories below 👇
+📌 *Check pinned repositories below*
 
 ---
 
@@ -70,11 +68,11 @@
 
 ## 🤝 Connect With Me
 - 💼 **LinkedIn:** https://www.linkedin.com/in/vansh-fermahe-4ab96b270/
-- 📧 **Email:vanshfermahe@gmail.com
+- 📧 **Email:** vanshfermahe@gmail.com
 
 ---
 
-## ⭐ GitHub Stats
+## 📈 GitHub Stats
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=VanshFermahe&show_icons=true&theme=tokyonight" />
 </p>
