@@ -53,7 +53,7 @@
 ## 🚀 Featured Projects
 - 🔹 **AI Article Summarizer** – Chrome extension to summarize web content using AI
 - 🔹 **Real-Time Chat Application** – Spring Boot + React + WebSockets
-- 🔹 **Expense Tracker** – MERN-based personal finance manager
+- 🔹 **Expense Tracker** – Application helps in tracking expenses
 - 🔹 **Quiz Application** – Backend-driven assessment platform
 
 📌 *Check pinned repositories below*
